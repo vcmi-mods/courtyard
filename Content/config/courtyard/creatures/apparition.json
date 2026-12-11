@@ -30,7 +30,7 @@
 				"icon" : "courtyard/icons/bonuses/im_animate.png"
 			},
 			"ephemeral" : {
-				"type" : "COMBAT_EVENT_TRIGGER",
+				"type" : "BATTLE_EVENT_TRIGGER",
 				"subtype" : "enchanted",
 				"addInfo" : {
 					"spell" : "ephemeral"
@@ -80,7 +80,7 @@
 			"noSpeed" : {
 				"type" : "STACKS_SPEED",
 				"val" : 0,
-				"valueType" : "INDEPENDENT_MIN",
+				"valueType" : "AT_MOST",
 				"description" : "{No Speed}\nApparitions are unable to move",
 				"icon" : "courtyard/icons/bonuses/sticky.png"
 			}
