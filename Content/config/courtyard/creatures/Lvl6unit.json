@@ -2,7 +2,7 @@
 	"mandrake" : {
 		"abilities" : {
 			"summonGuardians" : {
-				"type" : "COMBAT_EVENT_TRIGGER",
+				"type" : "BATTLE_EVENT_TRIGGER",
 				"subtype" : "summonGuardians",
 				"val" : 200,
 				"addInfo" : {
@@ -63,7 +63,7 @@
 	"regalMandrake" : {
 		"abilities" : {
 			"summonGuardians" : {
-				"type" : "COMBAT_EVENT_TRIGGER",
+				"type" : "BATTLE_EVENT_TRIGGER",
 				"subtype" : "summonGuardians",
 				"val" : 400,
 				"addInfo" : {
