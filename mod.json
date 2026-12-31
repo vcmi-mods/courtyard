@@ -219,5 +219,10 @@
 		"translations" : [
 			"translation/french.json"
 		]
+	},
+	"belarusian" : {
+		"translations" : [
+			"translation/belarusian.json"
+		]
 	}
 }
