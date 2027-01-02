@@ -33,7 +33,6 @@
 			"negative" : false,
 			"indifferent" : true
 		},
-		"immunity" : {},
 		"sounds" : {
 			"cast" : "courtyard/spells/SPELLQUAGMIRE.wav"
 		},
